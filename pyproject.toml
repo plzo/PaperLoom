@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+cache_dir = "local-only/pytest-cache"
+addopts = "--basetemp=.agent-artifacts/pytest-temp"

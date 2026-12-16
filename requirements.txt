@@ -1,0 +1,8 @@
+PySide6-Essentials==6.8.3
+PyMuPDF==1.26.7
+httpx==0.28.1
+anthropic==2.19.0
+rapidocr_onnxruntime==1.4.4
+numpy==2.2.6
+Pillow==11.3.0
+fonttools==4.60.1

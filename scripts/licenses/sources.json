@@ -1,0 +1,52 @@
+[
+  {
+    "file": "AGPL-3.0.txt",
+    "source": "https://www.gnu.org/licenses/agpl-3.0.txt",
+    "sha256": "e0eedba615d5cd1b986afb6c5b3a4b1ae33713e7e9dc74d19daec5e3221f9d2e"
+  },
+  {
+    "file": "LGPL-3.0.txt",
+    "source": "https://www.gnu.org/licenses/lgpl-3.0.txt",
+    "sha256": "7d3a95e5e06978064ed3f8e2b7c8f845e7fd8a405294727cc708f94cb83b8059"
+  },
+  {
+    "file": "Apache-2.0.txt",
+    "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  {
+    "file": "CPython-3.12-LICENSE.txt",
+    "source": "https://api.github.com/repos/python/cpython/contents/LICENSE?ref=v3.12.0",
+    "sha256": "343237e4be4e1787bb54019abcd61d48465ac7fc2e12f4183846fa68b8447371"
+  },
+  {
+    "file": "Qt-6.8.3-LGPL-3.0.txt",
+    "source": "https://api.github.com/repos/qt/qtbase/contents/LICENSES/LGPL-3.0-only.txt?ref=v6.8.3",
+    "sha256": "ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9"
+  },
+  {
+    "file": "RapidOCR-1.4.4-LICENSE.txt",
+    "source": "https://api.github.com/repos/RapidAI/RapidOCR/contents/LICENSE?ref=v1.4.4",
+    "sha256": "7125666e36cb851720619dcf28632c46dcc02a4b9b88f2df1ea43fdb00ccbce3"
+  },
+  {
+    "file": "GPL-3.0.txt",
+    "source": "https://api.github.com/repos/qt/qtbase/contents/LICENSES/GPL-3.0-only.txt?ref=v6.8.3",
+    "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
+  },
+  {
+    "file": "GPL-2.0.txt",
+    "source": "https://api.github.com/repos/qt/qtbase/contents/LICENSES/GPL-2.0-only.txt?ref=v6.8.3",
+    "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b"
+  },
+  {
+    "file": "Qt-6.8.3-GPL-exception-1.0.txt",
+    "source": "https://api.github.com/repos/qt/qtbase/contents/LICENSES/Qt-GPL-exception-1.0.txt?ref=v6.8.3",
+    "sha256": "c7daae6dbde7cbc69a4873db880eb49e91acf41030e5d2653ca5d36f6c608d49"
+  },
+  {
+    "file": "PyMuPDF-1.26.7-COPYING.txt",
+    "source": "https://api.github.com/repos/pymupdf/PyMuPDF/contents/COPYING?ref=1.26.7",
+    "sha256": "282751b8c98ee9e445346eb57a992c9ecbe25ed8dd554df046777313e19b10f9"
+  }
+]

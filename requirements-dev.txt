@@ -1,0 +1,4 @@
+# Build-only dependencies; not needed to run a release.
+-r requirements.txt
+pytest==8.4.2
+pyinstaller==6.16.0
